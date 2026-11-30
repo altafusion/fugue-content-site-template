@@ -18,14 +18,14 @@ allowBuilds:
 
 minimumReleaseAgeExclude:
   - '@altafusion/eslint-config@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
-  - '@altafusion/fugue-content@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
+  - '@altafusion/fugue-content@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2 || 0.9.1'
   - '@altafusion/fugue-nuxt-ui@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
   - '@altafusion/fugue-simple-auth@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
-  - '@altafusion/fugue-theme@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
-  - '@altafusion/fugue-ui@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
-  - '@altafusion/nuxt-base@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
+  - '@altafusion/fugue-theme@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2 || 0.9.1'
+  - '@altafusion/fugue-ui@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2 || 0.9.1'
+  - '@altafusion/nuxt-base@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2 || 0.9.1'
   - '@altafusion/shell@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
-  - '@altafusion/test-kit@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2'
+  - '@altafusion/test-kit@0.3.2 || 0.3.3 || 0.3.4 || 0.3.5 || 0.4.0 || 0.6.2 || 0.9.1'
   - '@nuxt/kit@4.7.0'
   - '@nuxt/nitro-server@4.7.0'
   - '@nuxt/nitro-v3-server@4.7.0'
@@ -36,3 +36,8 @@ minimumReleaseAgeExclude:
   - nitropack@2.14.0
   - nuxt@4.7.0
   - '@altafusion/nuxt-studio@1.8.2-altafusion.1'
+  - '@altafusion/eslint-config-preset@0.9.1'
+  - '@altafusion/fugue-access-gate@0.9.1'
+  - '@altafusion/fugue-app-shell@0.9.1'
+  - '@altafusion/fugue-devtools@0.9.1'
+  - '@altafusion/fugue-ui-base@0.9.1'
