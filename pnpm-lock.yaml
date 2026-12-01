@@ -189,17 +189,17 @@ importers:
   .:
     dependencies:
       '@altafusion/fugue-app-shell':
-        specifier: ^0.9.1
-        version: 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
+        specifier: ^0.9.2
+        version: 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
       '@altafusion/fugue-content':
-        specifier: ^0.9.1
-        version: 0.9.1(f5b2a0fc40330910566f6ba7121546b4)
+        specifier: ^0.9.2
+        version: 0.9.2(55227bc9edb25d7872f9149eac7cd242)
       '@altafusion/fugue-devtools':
-        specifier: ^0.9.1
-        version: 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
+        specifier: ^0.9.2
+        version: 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
       '@altafusion/fugue-theme':
-        specifier: ^0.9.1
-        version: 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
+        specifier: ^0.9.2
+        version: 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
       '@iconify-json/lucide':
         specifier: ^1.2.158
         version: 1.2.158
@@ -217,14 +217,14 @@ importers:
         version: 3.5.46(typescript@6.0.3)
     devDependencies:
       '@altafusion/eslint-config-preset':
-        specifier: ^0.9.1
-        version: 0.9.1(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
+        specifier: ^0.9.2
+        version: 0.9.2(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       '@altafusion/nuxt-base':
-        specifier: ^0.9.1
-        version: 0.9.1(088af4fda5dfd4da5531d5290d44f981)
+        specifier: ^0.9.2
+        version: 0.9.2(088af4fda5dfd4da5531d5290d44f981)
       '@altafusion/test-kit':
-        specifier: ^0.9.1
-        version: 0.9.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
+        specifier: ^0.9.2
+        version: 0.9.2(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
       '@types/node':
         specifier: ^26.6.6
         version: 26.6.6
@@ -278,61 +278,61 @@ packages:
     resolution: {integrity: sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==}
     engines: {node: '>=10'}
 
-  '@altafusion/eslint-config-preset@0.9.1':
-    resolution: {integrity: sha512-FhCDoZYsckSPu29X72AN8prgo+jnAcX66pCGPG7iIF+j0a9bnbpXkW8hYyStIKexGaKINk/lJSIkPPgXZB7G2g==}
+  '@altafusion/eslint-config-preset@0.9.2':
+    resolution: {integrity: sha512-2topE93ecI6M+vFjUBcHrC4QyE5mOgjxlSGrIdg+L+tGO5kAAfuv37PkdbKFjDTZ0qsUbtG1vWIIkWjYh5OFAg==}
     peerDependencies:
       '@antfu/eslint-config': ^10.0.0
       eslint: ^10.16.0
 
-  '@altafusion/fugue-access-gate@0.9.1':
-    resolution: {integrity: sha512-EZYQNYnlQ52e++w63HgH89EAn1PcYqrphKvoK4dJGd4djsKWV5zeGfxJsycc4MdlecYmvofrmx0oGu9f+ZhERA==}
+  '@altafusion/fugue-access-gate@0.9.2':
+    resolution: {integrity: sha512-YuoPKiTsXJIxRNYMs3EpSeKXsh0MYkvx0oD8kQUTkO5Zd1cqgVAuAutF1c4rPL0owVUgwBktkDU1h2RL93W/rQ==}
     peerDependencies:
       '@nuxt/ui': ^4.0.0
       nuxt: '>=4.0.0'
       vue: ^3.5.0
 
-  '@altafusion/fugue-app-shell@0.9.1':
-    resolution: {integrity: sha512-QNZ335Lm9XxPuzs3/ET75ZB4DsR3JeogvsJ5vbjfcJXIkjNWHJjsiC92AVMaqzXugMWjpJKaN4ljwb/wceGrdA==}
+  '@altafusion/fugue-app-shell@0.9.2':
+    resolution: {integrity: sha512-si5rkBbDFFptbCQBXP19FR3Y9Hnnq79HeWv5trO0nQIFGr4hISO3T08jTg0BkJzpfCqmlMzCBcUn6gZKm1xmdQ==}
     peerDependencies:
       nuxt: '>=4.0.0'
       vue: ^3.5.0
       vue-router: ^5.0.0
 
-  '@altafusion/fugue-content@0.9.1':
-    resolution: {integrity: sha512-JZgn/WZ4dZMxZMjQClg05MqQwoIMZKhwBS0aM42kHkjCibylqcmiv6IywM3lIz55PFOtjQ59+Z2MrCVnu1nP5Q==}
+  '@altafusion/fugue-content@0.9.2':
+    resolution: {integrity: sha512-iQx65y1sbwdlFwXgB6CudeEM/m3Ss8Gv4Poa3/9T05kWKOTuMudBGDX9uTIjQ7IEw1TQZ9lcApo4gZYePxa5lA==}
     peerDependencies:
-      '@altafusion/fugue-theme': 0.9.1
+      '@altafusion/fugue-theme': 0.9.2
       better-sqlite3: ^12.11.1
       h3: 1.15.11
       nuxt: ^4.7.0
       vue: ^3.5.46
       vue-router: ^5.5.3
 
-  '@altafusion/fugue-devtools@0.9.1':
-    resolution: {integrity: sha512-BUCzpyfCjt44Enpwrd/mRj/eVx9PQZfpLicvF3caDUDDhFKEBEGOnUvJCu/idsf79DG1ItPf1uqP5AArCae2KA==}
+  '@altafusion/fugue-devtools@0.9.2':
+    resolution: {integrity: sha512-8BDQPlCAT6I5kXysu37PATAkJiqTmLcoVlcS8MeUicmPG6D9zlsrHyJnABQw1OcE7C+5ZoTD04b4N/4uLSGc8Q==}
     peerDependencies:
       nuxt: '>=4.0.0'
       vue: ^3.5.0
       vue-router: ^5.0.0
 
-  '@altafusion/fugue-theme@0.9.1':
-    resolution: {integrity: sha512-NdSr08orMTfhWFlgCzH+kgnwa1FYvOMBoask2tGBHOBja3sIl7+3yq4daYdRPVvKVRk2y2ZzZfAJ5IZEnHF/yw==}
+  '@altafusion/fugue-theme@0.9.2':
+    resolution: {integrity: sha512-sWR0kx8CqBcuA+M/I8PHD1PVwZ/E5lsMVhuDF1AA6HYgxPFfKQveVQSTPh/6DcbZBosrLIRbgIqfKpPz2LuyGw==}
     peerDependencies:
       nuxt: '>=4.0.0'
 
-  '@altafusion/fugue-ui-base@0.9.1':
-    resolution: {integrity: sha512-Q0ndo7YV7vhw2s2dTt+jsgh15lt9YeEYDD8hYasqACT3+nY5/QdF1LGmHhcb9rRUiIExrb8Y7y0u9r3TtBnbZA==}
+  '@altafusion/fugue-ui-base@0.9.2':
+    resolution: {integrity: sha512-fqUs/6G6BXSaGKo2SJ93PgfJorKICwsxeWCxykxl2lcM+7FmslFIzf5gJC8FKVLJIFmYxwRTKbe+/k/H00pD8g==}
     peerDependencies:
       nuxt: '>=4.0.0'
 
-  '@altafusion/fugue-ui@0.9.1':
-    resolution: {integrity: sha512-aH3l13Ki58UsjfQqB2FNrqr39zEM1r7JlxCXnVY0IZA6gO5dq2HtMw/YxX4XX2k/M7gFlolwwDCMQcRA7ycqCg==}
+  '@altafusion/fugue-ui@0.9.2':
+    resolution: {integrity: sha512-5a57MTgIif7TGNWUvhdzPTCuvL2Pg7uhF8bVz9w8CfWyMtzlU6oF5VFe16Di7BcOI1WDthsv0MVeQGm8Oj4i3g==}
     peerDependencies:
       nuxt: '>=4.0.0'
       vue: ^3.5.0
 
-  '@altafusion/nuxt-base@0.9.1':
-    resolution: {integrity: sha512-abxXwqCqKiHZIpQ/vM3J2Havlj/D0oKck48e6S7y5jltYZc8EQD/MQgg2Z7HLiNhysYYvOEhxl1fWi6jPR43cw==}
+  '@altafusion/nuxt-base@0.9.2':
+    resolution: {integrity: sha512-W2UlZgnD81fQkzv09XCT0AL5O4P93ci2OatowH54ekuCFsxGtDPP7SpYaxr2HpqzbGJsORQmEI2C2ki85t9ZtA==}
     hasBin: true
     peerDependencies:
       nuxt: '>=4.0.0'
@@ -341,8 +341,8 @@ packages:
   '@altafusion/nuxt-studio@1.8.2-altafusion.1':
     resolution: {integrity: sha512-KXdJgZMPHFJFKCy0zxw1xCgg5wB0maHu4WqbQ/RSfsD4EGiZ5Y5o0pO2GIv+FPWrArI/uch5pfO5gylSBoekCw==}
 
-  '@altafusion/test-kit@0.9.1':
-    resolution: {integrity: sha512-YrTqyW75BNkwb2HrglU25sNOZ0ft+ADvweN+m3NaEP9ILvXF2jP39BM7Sl13PEEMnj9x4PmLWyDCxSA8wwgYSw==}
+  '@altafusion/test-kit@0.9.2':
+    resolution: {integrity: sha512-U/9SLYW9MkpE36pldPsqa447Pvk07vSIYfZUdJdDMdnlApexJkhug3OGyXBPmd0jM2w2JCvFHovmL+HUkE2sZA==}
     peerDependencies:
       '@nuxt/test-utils': '>=4.0.0'
     peerDependenciesMeta:
@@ -7380,12 +7380,12 @@ snapshots:
 
   '@alloc/quick-lru@5.3.0': {}
 
-  '@altafusion/eslint-config-preset@0.9.1(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))':
+  '@altafusion/eslint-config-preset@0.9.2(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))':
     dependencies:
       '@antfu/eslint-config': 10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
       eslint: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
 
-  '@altafusion/fugue-access-gate@0.9.1(@nuxt/schema@4.7.0)(@nuxt/ui@4.13.1(480d958d8361796aebfeef5686ec49f5))(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.0(9658f8da2ee5c239c3b052f7b8809ed8))(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vue@3.5.46(typescript@6.0.3))':
+  '@altafusion/fugue-access-gate@0.9.2(@nuxt/schema@4.7.0)(@nuxt/ui@4.13.1(480d958d8361796aebfeef5686ec49f5))(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.0(9658f8da2ee5c239c3b052f7b8809ed8))(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
       '@nuxt/ui': 4.13.1(480d958d8361796aebfeef5686ec49f5)
@@ -7404,9 +7404,9 @@ snapshots:
       - rolldown
       - unplugin
 
-  '@altafusion/fugue-app-shell@0.9.1(2b527f31e1b40e8c58f55d18e529622e)':
+  '@altafusion/fugue-app-shell@0.9.2(2b527f31e1b40e8c58f55d18e529622e)':
     dependencies:
-      '@altafusion/fugue-ui': 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
+      '@altafusion/fugue-ui': 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
       nuxt: 4.7.0(9658f8da2ee5c239c3b052f7b8809ed8)
       vue: 3.5.46(typescript@6.0.3)
       vue-router: 5.5.1(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
@@ -7516,12 +7516,12 @@ snapshots:
       - yup
       - zod
 
-  '@altafusion/fugue-content@0.9.1(f5b2a0fc40330910566f6ba7121546b4)':
+  '@altafusion/fugue-content@0.9.2(55227bc9edb25d7872f9149eac7cd242)':
     dependencies:
-      '@altafusion/fugue-access-gate': 0.9.1(@nuxt/schema@4.7.0)(@nuxt/ui@4.13.1(480d958d8361796aebfeef5686ec49f5))(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.0(9658f8da2ee5c239c3b052f7b8809ed8))(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vue@3.5.46(typescript@6.0.3))
-      '@altafusion/fugue-app-shell': 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
-      '@altafusion/fugue-theme': 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
-      '@altafusion/nuxt-base': 0.9.1(088af4fda5dfd4da5531d5290d44f981)
+      '@altafusion/fugue-access-gate': 0.9.2(@nuxt/schema@4.7.0)(@nuxt/ui@4.13.1(480d958d8361796aebfeef5686ec49f5))(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(nuxt@4.7.0(9658f8da2ee5c239c3b052f7b8809ed8))(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vue@3.5.46(typescript@6.0.3))
+      '@altafusion/fugue-app-shell': 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
+      '@altafusion/fugue-theme': 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
+      '@altafusion/nuxt-base': 0.9.2(088af4fda5dfd4da5531d5290d44f981)
       '@nuxt/content': 3.17.0(@nuxt/schema@4.7.0)(@oxc-project/types@0.156.0)(better-sqlite3@12.11.1)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(magic-string@1.4.5)(magicast@0.5.5)(mlly@1.8.2)(oxc-parser@0.160.0)(rolldown@1.2.19)(rollup@4.68.8)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
       '@nuxtjs/i18n': 10.7.0(@nuxt/schema@4.7.0)(@oxc-project/types@0.156.0)(dotenv@17.4.2)(esbuild@0.28.2)(giget@3.3.1)(jiti@2.7.0)(rolldown@1.2.19)(rollup@4.68.8)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
@@ -7652,9 +7652,9 @@ snapshots:
       - yup
       - zod
 
-  '@altafusion/fugue-devtools@0.9.1(2b527f31e1b40e8c58f55d18e529622e)':
+  '@altafusion/fugue-devtools@0.9.2(2b527f31e1b40e8c58f55d18e529622e)':
     dependencies:
-      '@altafusion/fugue-ui': 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
+      '@altafusion/fugue-ui': 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
       nuxt: 4.7.0(9658f8da2ee5c239c3b052f7b8809ed8)
       vue: 3.5.46(typescript@6.0.3)
       vue-router: 5.5.1(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
@@ -7764,10 +7764,10 @@ snapshots:
       - yup
       - zod
 
-  '@altafusion/fugue-theme@0.9.1(2b527f31e1b40e8c58f55d18e529622e)':
+  '@altafusion/fugue-theme@0.9.2(2b527f31e1b40e8c58f55d18e529622e)':
     dependencies:
-      '@altafusion/fugue-ui-base': 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
-      '@altafusion/nuxt-base': 0.9.1(088af4fda5dfd4da5531d5290d44f981)
+      '@altafusion/fugue-ui-base': 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
+      '@altafusion/nuxt-base': 0.9.2(088af4fda5dfd4da5531d5290d44f981)
       '@iconify-json/lucide': 1.2.161
       '@iconify-json/simple-icons': 1.2.104
       '@nuxt/eslint': 1.17.0(@nuxt/schema@4.7.0)(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(oxc-parser@0.160.0)(rolldown@1.2.19)(rollup@4.68.8)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
@@ -7883,10 +7883,10 @@ snapshots:
       - yup
       - zod
 
-  '@altafusion/fugue-ui-base@0.9.1(2b527f31e1b40e8c58f55d18e529622e)':
+  '@altafusion/fugue-ui-base@0.9.2(2b527f31e1b40e8c58f55d18e529622e)':
     dependencies:
-      '@altafusion/eslint-config-preset': 0.9.1(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
-      '@altafusion/nuxt-base': 0.9.1(088af4fda5dfd4da5531d5290d44f981)
+      '@altafusion/eslint-config-preset': 0.9.2(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
+      '@altafusion/nuxt-base': 0.9.2(088af4fda5dfd4da5531d5290d44f981)
       '@nuxt/eslint': 1.17.0(@nuxt/schema@4.7.0)(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(confbox@0.3.2)(dotenv@17.4.2)(esbuild@0.28.2)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(oxc-parser@0.160.0)(rolldown@1.2.19)(rollup@4.68.8)(srvx@1.0.8)(supports-color@10.2.2)(typescript@6.0.3)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))
       '@nuxt/icon': 2.6.3(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(nitropack@2.14.0(acorn@8.19.0)(bare-buffer@3.7.3)(better-sqlite3@12.11.1)(ioredis@5.11.1(supports-color@10.2.2))(oxc-parser@0.160.0)(rolldown@1.2.19)(srvx@1.0.8)(supports-color@10.2.2)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
       '@nuxt/ui': 4.13.1(480d958d8361796aebfeef5686ec49f5)
@@ -8000,9 +8000,9 @@ snapshots:
       - yup
       - zod
 
-  '@altafusion/fugue-ui@0.9.1(2b527f31e1b40e8c58f55d18e529622e)':
+  '@altafusion/fugue-ui@0.9.2(2b527f31e1b40e8c58f55d18e529622e)':
     dependencies:
-      '@altafusion/fugue-ui-base': 0.9.1(2b527f31e1b40e8c58f55d18e529622e)
+      '@altafusion/fugue-ui-base': 0.9.2(2b527f31e1b40e8c58f55d18e529622e)
       '@vueuse/core': 14.4.0(vue@3.5.46(typescript@6.0.3))
       nuxt: 4.7.0(9658f8da2ee5c239c3b052f7b8809ed8)
       tailwind-merge: 3.7.1
@@ -8114,9 +8114,9 @@ snapshots:
       - yup
       - zod
 
-  '@altafusion/nuxt-base@0.9.1(088af4fda5dfd4da5531d5290d44f981)':
+  '@altafusion/nuxt-base@0.9.2(088af4fda5dfd4da5531d5290d44f981)':
     dependencies:
-      '@altafusion/eslint-config-preset': 0.9.1(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
+      '@altafusion/eslint-config-preset': 0.9.2(@antfu/eslint-config@10.0.0(@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3))(@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(@vue/compiler-sfc@3.5.46)(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.6)(happy-dom@21.0.4)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))))(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       '@nuxt/kit': 4.7.0(@nuxt/schema@4.7.0)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@1.4.5)(mlly@1.8.2)(oxc-parser@0.160.0)(rolldown@1.2.19)(unplugin@3.7.0(esbuild@0.28.2)(rolldown@1.2.19)(rollup@4.68.8)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1)))
       defu: 6.1.7
       nuxt: 4.7.0(9658f8da2ee5c239c3b052f7b8809ed8)
@@ -8212,7 +8212,7 @@ snapshots:
       - vue
       - webpack
 
-  '@altafusion/test-kit@0.9.1(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))':
+  '@altafusion/test-kit@0.9.2(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       '@playwright/test': 1.65.1
       '@vitejs/plugin-vue': 6.0.11(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.4)(yaml@2.9.1))(vue@3.5.46(typescript@6.0.3))
